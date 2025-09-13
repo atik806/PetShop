@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|c:\\users\\atik shahriar\\desktop\\windowsformsapp1\\windowsformsapp1\\vendormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendormanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendororderscontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendororderscontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendorpetscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendorpetscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendorpetscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendorpetscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendororderscontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendororderscontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendoradoptionrequestscontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendoradoptionrequestscontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendorpetscontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendorpetscontrol.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendorssignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendorssignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendorprofileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendorprofileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendororderscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendororderscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendororderscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendororderscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\customerprofileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\customerprofileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\windowsformsapp1\\vendordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{484677EA-739A-47D7-A49A-054D75A806BE}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\vendordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetListControl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendorPetsControl.resx",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetsControl.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorPetsControl.resx",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetsControl.resx",
+              "RelativeToolTip": "WindowsFormsApp1\\VendorPetsControl.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-12T08:44:52.785Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VendorOrdersControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorOrdersControl.Designer.cs",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\VendorOrdersControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T08:44:55.427Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VendorAdoptionRequestsControl.resx",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorAdoptionRequestsControl.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorAdoptionRequestsControl.resx",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorAdoptionRequestsControl.resx",
+              "RelativeToolTip": "WindowsFormsApp1\\VendorAdoptionRequestsControl.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-12T10:20:57.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VendorPetsControl.cs",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetsControl.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorPetsControl.cs",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetsControl.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\VendorPetsControl.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwCsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:20:21.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VendorPetsControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetsControl.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorPetsControl.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetsControl.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetsControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:20:09.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "vendormanagement.cs",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendormanagement.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\vendormanagement.cs",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendormanagement.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\vendormanagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:02:54.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VendorOrdersControl.resx",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorOrdersControl.resx",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.resx",
+              "RelativeToolTip": "WindowsFormsApp1\\VendorOrdersControl.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-12T10:20:59.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "vendormanagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendormanagement.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\vendormanagement.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendormanagement.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendormanagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:02:36.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VendorPetListControl.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetListControl.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetListControl.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetListControl.cs",
+              "RelativeToolTip": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorPetListControl.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T08:36:25.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VendorDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorDashboard.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorDashboard.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorDashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:08:33.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "vendorsSignup.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendorsSignup.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\vendorsSignup.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendorsSignup.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\vendorsSignup.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:08:28.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VendorProfileForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorProfileForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorProfileForm.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorProfileForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorProfileForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:08:26.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VendorOrdersControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorOrdersControl.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\User\\OneDrive\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:08:23.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VendorOrdersControl.cs",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\VendorOrdersControl.cs",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\VendorOrdersControl.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\VendorOrdersControl.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAMwKQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T16:58:24.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerProfileForm.cs",
+              "DocumentMoniker": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\CustomerProfileForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\CustomerProfileForm.cs",
+              "ToolTip": "C:\\Users\\Atik Shahriar\\Desktop\\WindowsFormsApp1\\WindowsFormsApp1\\CustomerProfileForm.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\CustomerProfileForm.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAIAwwEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T16:36:45.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
